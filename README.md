@@ -1,5 +1,7 @@
 # NGFF RFC-8 collection validator
 
+[![npm version](https://img.shields.io/npm/v/@fractal-analytics-platform/ngff-rfc8-validator)](https://www.npmjs.com/package/@fractal-analytics-platform/ngff-rfc8-validator)
+
 Proof of concept of validation tools for NGFF RFC-8 collections based on JSON Schemas - see https://ngff.openmicroscopy.org/rfc/8/index.html.
 
 ⚠️ **WARNING**: This project is a proof of concept. It is experimental, unstable, and not intended for production use. Its functionality will evolve with RFC-8 progress.
