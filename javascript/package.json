@@ -1,5 +1,6 @@
 {
   "name": "@fractal-analytics-platform/ngff-rfc8-validator",
+  "description": "Validation of NGFF RFC-8 collections metadata",
   "version": "0.0.5",
   "type": "module",
   "license": "BSD-3-Clause",
@@ -9,7 +10,8 @@
     "url": "git+https://github.com/fractal-analytics-platform/ngff-rfc8-validator.git"
   },
   "publishConfig": {
-    "registry": "https://registry.npmjs.org"
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
   },
   "files": [
     "dist/**/*",
